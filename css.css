@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+     font-family: "Poppins", sans-serif,"Open Sans", sans-serif;
+     background-color: hsl(257, 40%, 49%) ;
+    background-image:url(images/bg-desktop.svg);
+    background-size: auto;
+    background-repeat: no-repeat;
+     align-items: center;     
+     position: relative;  
+     padding:40px 50px 0; 
+     min-height:100vh;
+     
+}
+
+header{
+    margin-bottom: 30px;
+}
+header .logo{
+    width: 200px;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 30px;
+}
+.container .image{
+    flex:1.2;
+}
+.container .image img{
+    width:100%;
+    height:100%;
+}
+
+.container .text{
+    flex: 1;
+    
+    margin-bottom:80px ;
+    
+}
+.container .text h1{
+    color:white;
+    font-size:2.5rem;
+    line-height: 1.4;
+    margin-bottom:25px ;
+    text-align:left;
+    font-weight: 600;
+    font-family:"Poppins", sans-serif ;
+    
+
+}
+.container .text p{
+    text-align: left;
+    line-height: 1.7;
+    margin-bottom:25px ;
+    color: white;
+    font-family:"Open Sans", sans-serif; 
+    font-weight:400 ;
+
+}
+.container .text button{
+    padding:15px 30px ;
+    border-radius:50px ;
+    border:none ;
+    width:180px ;
+    box-shadow:3px 3px 12px rgb(58, 56, 56) ;
+    color:hsl(257, 40%, 49%) ; 
+    transition:0.3s ;
+}
+.container .text button:hover{
+    background-color: hsl(300, 69%, 71%) ;
+    color:white ;
+}
+footer{
+    display: flex;
+    justify-content: end;
+    margin-bottom: 30px;
+}
+footer .social-icons a{
+    width:40px ;
+    height: 40px;
+    color:white ;
+    margin-left:20px;
+    border:1px solid white ;
+    border-radius:50% ;
+    padding:8px ;
+    transition:0.3s ;
+    
+}
+footer .social-icons a:hover{
+    color: hsl(300, 56%, 54%) ;
+    border-color:hsl(300, 61%, 55%) ;
+}
+@media (max-width:992px){
+  
+    header{
+    margin-bottom: 60px;
+}
+.container{
+    flex-direction: column;
+    margin-bottom:10px ;
+    
+}
+.container .text{
+    text-align: center;
+}
+.container .text h1{
+    text-align: center;
+    margin-bottom:20px ;
+}
+.container .text p{
+    text-align: center;
+}
+.container .text button{
+    width: 200px;
+}
+footer{
+    justify-content: center;
+}
+}
+@media (max-width:772px){
+    body{
+        background-image:url(images/bg-mobile.svg) ;
+    }
+
+
+}
